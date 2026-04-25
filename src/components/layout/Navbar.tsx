@@ -1,10 +1,10 @@
 "use client";
 
-import {  Menu  } from "lucide-react";
+import { Menu } from "lucide-react";
 
 import {
   Accordion,
- 
+
 } from "@/components/ui/accordion";
 import { Button } from "@/components/ui/button";
 import {
@@ -13,7 +13,7 @@ import {
   NavigationMenuItem,
   NavigationMenuLink,
   NavigationMenuList,
- 
+
 } from "@/components/ui/navigation-menu";
 import {
   Sheet,
@@ -65,7 +65,7 @@ const Navbar = ({
   },
   menu = [
     { title: "Home", url: "/" },
-    
+
     {
       title: "Blogs",
       url: "/blogs",
@@ -74,6 +74,10 @@ const Navbar = ({
       title: "About",
       url: "/about",
     },
+    {
+      title: "Dashboard",
+      url: "/dashboard",
+    }
   ],
   auth = {
     login: { title: "Login", url: "/login" },
@@ -145,12 +149,12 @@ const Navbar = ({
                       />
                       <ModeToggle />
                     </Link>
-                    
+
                   </SheetTitle>
-                   
+
                 </SheetHeader>
                 <div className="flex flex-col gap-6 p-4">
-                 
+
                   <Accordion
                     type="single"
                     collapsible
@@ -178,12 +182,12 @@ const Navbar = ({
 };
 
 const renderMenuItem = (item: MenuItem) => {
- return (
+  return (
     <NavigationMenuItem key={item.title}>
       <NavigationMenuLink asChild
         className="group inline-flex h-10 w-max items-center justify-center rounded-md bg-background px-4 py-2 text-sm font-medium transition-colors hover:bg-muted hover:text-accent-foreground"
       >
-      <Link  href={item.url} >  {item.title} </Link>
+        <Link href={item.url} >  {item.title} </Link>
       </NavigationMenuLink>
     </NavigationMenuItem>
   );
@@ -197,6 +201,6 @@ const renderMobileMenuItem = (item: MenuItem) => {
     </Link>
   );
 };
- 
+
 
 export { Navbar };
