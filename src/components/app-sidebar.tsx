@@ -35,6 +35,9 @@ const data = {
         {
           title: "Home",
           url: "/",
+        }, {
+          title: "practice",
+          url: "/practice",
         }
       ],
     },

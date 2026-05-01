@@ -15,9 +15,11 @@ import {
 } from "@/components/ui/sidebar"
 import Link from "next/link";
 
-export default function DashboardLayout({
-    children,
-}: { children: React.ReactNode; }) {
+export default function DashboardLayout({ admin, user }: {
+
+    admin: React.ReactNode;
+    user: React.ReactNode;
+}) {
     return (
         <SidebarProvider>
             <AppSidebar />
@@ -41,7 +43,10 @@ export default function DashboardLayout({
                     </Breadcrumb>
                 </header>
                 <div className="flex flex-1 flex-col gap-4 p-4">
-                    {children}
+                    {admin}
+                    {user}
+
+
                 </div>
             </SidebarInset>
         </SidebarProvider>

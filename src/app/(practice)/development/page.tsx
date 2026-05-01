@@ -1,7 +1,0 @@
-import React from 'react'
-
-export default function DevelopmentPage() {
-    return (
-        <div>DevelopmentPage</div>
-    )
-}
